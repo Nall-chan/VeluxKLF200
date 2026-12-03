@@ -12,7 +12,7 @@ eval('declare(strict_types=1);namespace KLF200Scene {?>' . file_get_contents(__D
  * KLF200Scene Klasse implementiert eine Scene
  * Erweitert IPSModule.
  *
- * @author        Michael Tröger <micha@nall-chan.net>
+ * @author        Michael Tröger <nall4chan@gmail.com>
  * @copyright     2024 Michael Tröger
  * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
  *

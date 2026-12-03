@@ -12,7 +12,7 @@ eval('declare(strict_types=1);namespace KLF200Node {?>' . file_get_contents(__DI
  * KLF200Node Klasse implementiert ein Gerät
  * Erweitert IPSModule.
  *
- * @author        Michael Tröger <micha@nall-chan.net>
+ * @author        Michael Tröger <nall4chan@gmail.com>
  * @copyright     2024 Michael Tröger
  * @license       Custom Non-Commercial Share-Alike License (see LICENSE)
  *
